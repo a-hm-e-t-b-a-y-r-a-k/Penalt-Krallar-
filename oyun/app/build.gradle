@@ -1,0 +1,25 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.damla.minifutbol'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.damla.minifutbol'
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName '1.0'
+    }
+}
+
+dependencies {
+    // Filament loads animated GLB (binary glTF) character models at runtime.
+    // Keep this version compatible with the project's compileSdk 35 / AGP 8.7.3.
+    def filamentVersion = '1.54.5'
+    implementation "com.google.android.filament:filament-android:$filamentVersion"
+    implementation "com.google.android.filament:gltfio-android:$filamentVersion"
+    implementation "com.google.android.filament:filament-utils-android:$filamentVersion"
+}
